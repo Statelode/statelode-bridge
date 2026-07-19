@@ -1,0 +1,39 @@
+{
+  "name": "statelode-bridge",
+  "version": "0.1.7",
+  "mcpName": "dev.statelode/statelode",
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "stdio to Streamable HTTP MCP bridge for StateLode",
+  "homepage": "https://github.com/Statelode/statelode-bridge#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Statelode/statelode-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Statelode/statelode-bridge/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "statelode-bridge": "dist/index.js"
+  },
+  "files": ["dist"],
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "pnpm build",
+    "test": "pnpm build && node --test test/*.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "eventsource": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3"
+  }
+}
