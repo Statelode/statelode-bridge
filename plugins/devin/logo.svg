@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">StateLode</title>
+  <desc id="desc">StateLode node-and-vein mark on a dark bedrock canvas.</desc>
+  <rect width="64" height="64" rx="12" fill="#0A090D" />
+  <g transform="translate(8 8)">
+    <g fill="none" stroke="#F4F3F6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4">
+      <path d="M22 25 C16 21 12 17 8 10" />
+      <path d="M22 25 C31 22 37 17 42 9" />
+      <path d="M22 25 C20 33 16 39 10 43" />
+      <path d="M22 25 C30 31 35 36 39 43" />
+    </g>
+    <g fill="#F4F3F6">
+      <circle cx="8" cy="10" r="2.1" />
+      <circle cx="42" cy="9" r="2.1" />
+      <circle cx="10" cy="43" r="2.1" />
+      <circle cx="39" cy="43" r="2.1" />
+    </g>
+    <circle cx="22" cy="25" r="5.4" fill="#7C5CFF" />
+    <circle cx="22" cy="25" r="9" fill="none" stroke="#7C5CFF" stroke-width="1.4" opacity=".28" />
+  </g>
+</svg>
