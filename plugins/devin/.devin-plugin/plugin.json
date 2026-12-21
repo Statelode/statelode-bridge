@@ -1,0 +1,15 @@
+{
+  "name": "statelode",
+  "displayName": "StateLode",
+  "description": "Search, claim and update shared tasks so Devin picks up exactly where another agent or teammate stopped",
+  "shortDescription": "Shared task board for coding agents",
+  "homepage": "https://statelode.dev",
+  "repository": "https://github.com/Statelode/statelode-bridge",
+  "logo": "logo.svg",
+  "keywords": ["Productivity", "Development Tools"],
+  "mcpServers": {
+    "statelode": {
+      "url": "https://api.statelode.dev/mcp"
+    }
+  }
+}

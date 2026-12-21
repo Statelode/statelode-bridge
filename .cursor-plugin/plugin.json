@@ -1,0 +1,15 @@
+{
+  "name": "statelode",
+  "displayName": "StateLode",
+  "version": "0.1.9",
+  "description": "Shared task board for AI coding agents: search, claim, update and hand off tasks across sessions, agents and teammates.",
+  "author": {
+    "name": "StateLode",
+    "email": "hello@statelode.dev"
+  },
+  "homepage": "https://statelode.dev",
+  "repository": "https://github.com/Statelode/statelode-bridge",
+  "license": "Apache-2.0",
+  "keywords": ["mcp", "tasks", "handoff", "agents", "project-management"],
+  "logo": "assets/logo.svg"
+}

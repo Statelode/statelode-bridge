@@ -1,0 +1,10 @@
+{
+  "name": "statelode",
+  "version": "0.1.9",
+  "description": "Shared task board for AI coding agents. Search, claim, update and hand off tasks so the next session or agent picks up where the last one stopped.",
+  "mcpServers": {
+    "statelode": {
+      "httpUrl": "https://api.statelode.dev/mcp"
+    }
+  }
+}

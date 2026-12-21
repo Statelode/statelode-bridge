@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "statelode": {
+      "url": "https://api.statelode.dev/mcp"
+    }
+  }
+}
