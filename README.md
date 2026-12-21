@@ -82,3 +82,4 @@ browser) is described for each agent marketplace from this repo:
 | `.cursor-plugin/plugin.json` + `mcp.json` | Grok Build (formerly Cursor) plugin marketplace |
 | `gemini-extension.json` | Gemini CLI extensions gallery |
 | `plugins/devin/.devin-plugin/plugin.json` | Devin marketplace (wrapped by CognitionAI/devin-marketplace) |
+| `llms-install.md` | Setup steps agents such as Cline follow from the marketplace |
