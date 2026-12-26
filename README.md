@@ -3,7 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/statelode-bridge)](https://www.npmjs.com/package/statelode-bridge)
 [![npm downloads](https://img.shields.io/npm/dm/statelode-bridge)](https://www.npmjs.com/package/statelode-bridge)
 [![license](https://img.shields.io/npm/l/statelode-bridge)](./LICENSE)
-[![MCP Registry](https://img.shields.io/badge/MCP_Registry-dev.statelode%2Fstatelode-6E56CF)](https://registry.modelcontextprotocol.io)
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-dev.statelode%2Fstatelode-1B1024)](https://registry.modelcontextprotocol.io)
 
 `statelode-bridge` lets stdio-first MCP clients talk to StateLode's hosted Streamable HTTP
 MCP endpoint.
